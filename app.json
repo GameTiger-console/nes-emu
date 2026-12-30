@@ -1,0 +1,7 @@
+{
+    "name": "NES",
+    "text": "Games from the SD card",
+    "accent": "#c0304c",
+    "icon": "assets/icon.png",
+    "largeIcon": "assets/icon-large.png"
+}
