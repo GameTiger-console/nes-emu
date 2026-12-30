@@ -37,7 +37,7 @@ ${CXX:-c++} $FLAGS "$BUILD/list_test.o" "$BUILD/sdcard.o" "$BUILD/storage.o" "$B
 "$BUILD/list_test" > "$BUILD/list.log" 2>&1 & PIDS="$PIDS $!"
 result=0
 wait_all $PIDS || result=1
-tail -3 "$BUILD/nes.log" "$BUILD/list.log"
+tail -n 3 "$BUILD/nes.log" "$BUILD/list.log"
 [ $result = 0 ]
 echo "All tests of the NES passed"
 
